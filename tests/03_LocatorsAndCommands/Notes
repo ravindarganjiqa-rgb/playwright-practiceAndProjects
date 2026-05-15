@@ -1,0 +1,29 @@
+1. Page.goto
+
+referer (goto the url with referer url)
+timeout ( waits for pagetimeout)
+
+waitUntil( 4 more options as shown below)
+
+
+ waituntil has four options:
+ commit
+ documentloaded
+ load
+networkIdle
+
+2. Referer
+if Base url is not  navigated/opened then
+ child url will not be launched.(Banking applications)
+
+ Locatoer preference 
+ 1. id
+ 2. name
+ 3. class name
+ 4. tag name
+ 5. css selector
+ 6. xpath
+//preference order: id-> name->class name-> tag name =>css selector ->xpath
+rule: 
+id -> use #
+class -> use .

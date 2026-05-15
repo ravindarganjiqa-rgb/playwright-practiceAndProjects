@@ -1,0 +1,31 @@
+- Shadow DOM is a web standard that lets a component encapsulate 
+its own DOM tree and CSS, hidden from the main document. 
+
+
+### Why it exists
+When you use a `<video>` tag, you get play buttons, a progress bar, volume controls. Where does that HTML live? It's not in the page source. The browser builds it inside a shadow DOM attached to the video element. Same with `<input type="date">`, `<select>`, and other native widgets.
+
+Web Components (custom elements like `<my-button>`) use the same mechanism. A component author wraps internal HTML and CSS in a shadow root so their button styles don't fight with the host page's CSS, and the host page's CSS doesn't accidentally break the component.
+
+
+
+<my-component>
+  #shadow-root (open)
+    <style>
+      button { background: red; }  /* scoped to this shadow */
+    </style>
+    <button>Click me</button>
+</my-component>
+
+### Why testers care
+Shadow DOM breaks traditional selectors. In Selenium:
+
+// This FAILS - can't pierce shadow boundary with regular selectors driver.findElement(By.cssSelector("my-component button"))
+
+
+
+### Playwright handles it automatically
+// Just works - Playwright pierces shadow DOM transparently 
+
+await page.locator('my-component button').click();
+

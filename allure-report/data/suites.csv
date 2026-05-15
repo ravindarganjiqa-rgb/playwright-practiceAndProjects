@@ -1,0 +1,3 @@
+"DESCRIPTION","DURATION IN MS","NAME","PARENT SUITE","START TIME","STATUS","STOP TIME","SUB SUITE","SUITE","TEST CLASS","TEST METHOD"
+"Verify Funds transfer work flow","3400","verify TTA Bank FundTransfer","chromium","2026-05-03","passed","2026-05-03","two tests","Projects\Project4.spec.ts","",""
+"Verify Login and Existing balance","3259","TTABank Signu_up and verify current balance","chromium","2026-05-03","passed","2026-05-03","two tests","Projects\Project4.spec.ts","",""

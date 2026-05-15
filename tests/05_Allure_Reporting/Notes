@@ -1,0 +1,57 @@
+## Getting started with Allure Playwright
+- Make sure [﻿Node.js](https://nodejs.org/) is installed.
+- Make sure that you run this command from the parent Playwright Folder,
+    - npm install --save-dev @playwright/test allure-playwright
+
+- In the `playwright.config.ts add this line``["allure-playwright"]]` 
+- Check Confgi - npx playwright test
+- `import * as allure from "allure-js-commons";` 
+    - await allure.epic("VWO Login Tests");
+await allure.description("Verify that the login is page works")
+await allure.feature("Essential features");
+await allure.story("Authentication"); 
+
+- Go to the Terminal - 
+    - `export ALLURE_LABEL_epic=WebInterface` 
+
+- npx playwright test tests/05_Allure_Reporting/230_Login.spec.ts
+- Make sure that before running this command - npm i allure-commandline (one time)
+- To see the Results -> allure serve allure-results/
+- Reference -> [﻿allurereport.org/docs/playwright/](https://allurereport.org/docs/playwright/) 
+
+
+ I want to add a custom log 
+
+ await allure.attachment("Text file", "This is the file content.", ContentType.TEXT);
+
+
+
+
+
+
+- 95% - Default Playwright Reporter
+- 2-3% - Allure Reporter - HTML
+- 1% Custom Solution -> Create by using AI or You can reuse CustomTTA Reporter. 
+
+ Custom reporter, how to add to your project 
+
+[﻿github.com/PramodDutta/Advance-Playwright-Framework/blob/main/src/utils/CustomTTAReporter.ts](https://github.com/PramodDutta/Advance-Playwright-Framework/blob/main/src/utils/CustomTTAReporter.ts) 
+
+@CustomTTAReporter.ts please add CustomReporter to Playwright and run the 230 login.spec, and make sure that video screenshots are also enabled for all the things.
+
+---
+
+Master the Claude Code Here- [﻿courses.thetestingacademy.com/courses/sdet-club-masterclasses-1337/contents/698eb9a602af9](https://courses.thetestingacademy.com/courses/sdet-club-masterclasses-1337/contents/698eb9a602af9) 
+
+
+
+---
+
+ I want to do the heavy lifting part. -> Claude AI subscription 20$
+
+ okay, sir, I don't need a heavy directory part. I need open source tools and everything. Then use cheaper versions like **OpenCode(  OS, Kimi K2.6)**  - 484 Rs per 
+ 
+
+
+ You’re using PowerShell. `export` is bash syntax. In PowerShell use: $env:ALLURE_LABEL_epic = “WebInterface”. For allure serve, install via: npm i -g allure-commandline, then run: npx allure serve allure-results.
+
